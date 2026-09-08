@@ -13,6 +13,22 @@ main{max-width:900px;margin:35px auto;padding:0 20px}
 h2{margin-top:0;color:#2864e8}.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:15px}
 .feature{padding:20px;background:#eef4ff;border-radius:14px}.feature b{display:block;margin-bottom:7px}
 footer{text-align:center;padding:30px;color:#697386}
+/* Download button style add chesamu */
+.download-btn {
+    background-color: #2864e8;
+    color: white;
+    padding: 14px 28px;
+    text-decoration: none;
+    font-size: 18px;
+    border-radius: 12px;
+    display: inline-block;
+    margin-top: 15px;
+    font-weight: bold;
+    box-shadow: 0 4px 12px rgba(40, 100, 232, 0.3);
+}
+.download-btn:hover {
+    background-color: #1f50bc;
+}
 </style>
 </head>
 <body>
@@ -21,6 +37,15 @@ footer{text-align:center;padding:30px;color:#697386}
 <p>Play Sudoku, improve your skills, and connect with the community.</p>
 </header>
 <main>
+<section class="card" style="text-align: center;">
+<h2>Download Chatty Sudoku App</h2>
+<p>Get the APK file directly and start playing on your Android device.</p>
+<!-- Ikkada download button add chesamu -->
+<a href="downloads/app-debug.apk" download class="download-btn">
+    📱 Download APK
+</a>
+</section>
+
 <section class="card">
 <h2>About Chatty Sudoku</h2>
 <p>Chatty Sudoku is a simple and fun Sudoku game for Android users. Players can solve Sudoku puzzles, track completed levels, share their progress, and connect with other players.</p>
